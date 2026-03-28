@@ -1,0 +1,5 @@
+{
+  "name": "Life Stage Toggle",
+  "description": "An animated toggle component switching between Child and Adult states, inspired by day/night toggles, with AI image generation.",
+  "requestFramePermissions": []
+}
